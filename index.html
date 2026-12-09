@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Academia Fisiocorpus em Sorriso - MT. Movimento, saúde e evolução. Conheça as modalidades, estrutura e consulte os planos pelo WhatsApp.">
+  <meta name="keywords" content="academia em Sorriso MT, Fisiocorpus, musculação, treinamento funcional, cross training">
+  <meta property="og:title" content="Fisiocorpus | Movimento, saúde e evolução">
+  <meta property="og:description" content="Seu próximo nível começa aqui. Conheça a Academia Fisiocorpus em Sorriso - MT.">
+  <meta property="og:type" content="website">
+  <title>Fisiocorpus | Movimento, saúde e evolução</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--black:#050505;--red:#e32636;--white:#fff;--muted:#aaa;--panel:#151515;--line:rgba(255,255,255,.12);--font:'DM Sans',sans-serif;--display:'Barlow Condensed',sans-serif}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{background:var(--black);color:var(--white);font-family:var(--font);overflow-x:hidden}
+    body.menu-open{overflow:hidden}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    img{display:block;max-width:100%}
+    .container{width:min(1180px,calc(100% - 48px));margin:auto}
+    .eyebrow{display:flex;align-items:center;gap:12px;color:var(--red);font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:30px;height:2px;background:var(--red)}
+    .section-title{font:800 clamp(2.8rem,6vw,5.2rem)/.9 var(--display);text-transform:uppercase;letter-spacing:-.02em;margin:17px 0}
+    .section-title span{color:var(--red)}
+    .section-copy{max-width:620px;color:#b8b8b8;line-height:1.8;font-size:.98rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:16px 23px;background:var(--red);border:1px solid var(--red);color:white;font-weight:800;font-size:.76rem;letter-spacing:.09em;text-transform:uppercase;transition:.25s;cursor:pointer}
+    .btn:hover{background:#ff3345;border-color:#ff3345;transform:translateY(-3px);box-shadow:0 12px 35px #e3263640}
+    .btn-outline{background:transparent;border-color:#ffffff55}
+    .btn-outline:hover{background:white;color:#080808;border-color:white;box-shadow:none}
+    .arrow{font-size:1.1rem;line-height:0}
+    .site-header{height:86px;position:fixed;z-index:1000;inset:0 0 auto;background:linear-gradient(180deg,rgba(0,0,0,.88),transparent);transition:.3s}
+    .site-header.scrolled{background:rgba(5,5,5,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav-wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;font:900 1.8rem/.8 var(--display);letter-spacing:.04em}
+    .brand-mark{width:34px;height:34px;border:3px solid var(--red);transform:skew(-12deg);position:relative}
+    .brand-mark:after{content:"";position:absolute;inset:6px -6px -6px 6px;border:2px solid white}
+    .brand small{display:block;font:700 .48rem var(--font);letter-spacing:.34em;color:#aaa;margin-top:7px}
+    .nav-links{display:flex;align-items:center;gap:clamp(14px,2vw,28px)}
+    .nav-links a{font-size:.68rem;font-weight:800;letter-spacing:.09em;color:#ddd;transition:.2s}
+    .nav-links a:hover{color:var(--red)}
+    .header-cta{padding:13px 17px;font-size:.68rem;white-space:nowrap}
+    .menu-toggle{display:none;background:none;border:0;color:white;font-size:1.8rem;cursor:pointer}
+    .hero{min-height:760px;height:min(900px,100svh);position:relative;display:flex;align-items:center;isolation:isolate;overflow:hidden}
+    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#050505 0%,rgba(5,5,5,.96) 28%,rgba(5,5,5,.65) 53%,rgba(5,5,5,.12) 100%),linear-gradient(0deg,#050505 0%,transparent 35%);z-index:-1}
+    .hero-photo{position:absolute;z-index:-2;inset:0 0 0 30%;background:url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=2000&q=88') center 35%/cover no-repeat;filter:contrast(1.08) saturate(.65)}
+    .hero:after{content:"";position:absolute;z-index:-1;right:-12%;top:12%;width:50vw;height:70%;background:radial-gradient(ellipse,#e326362b,transparent 65%);pointer-events:none}
+    .hero-content{padding-top:80px;max-width:690px}
+    .hero-kicker{display:inline-flex;align-items:center;gap:10px;color:#ddd;font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:25px}
+    .hero-kicker:before{content:"";width:34px;height:2px;background:var(--red)}
+    h1{font:900 clamp(4.4rem,9vw,8.3rem)/.78 var(--display);letter-spacing:-.035em;text-transform:uppercase;max-width:760px}
+    h1 span{display:block;color:var(--red)}
+    .hero-description{max-width:510px;color:#c6c6c6;line-height:1.75;margin:30px 0 27px;font-size:1rem}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:66px;padding-top:24px;border-top:1px solid #ffffff2a;max-width:790px}
+    .hero-stat{display:flex;align-items:center;gap:11px;color:#e7e7e7;font-size:.66rem;font-weight:800;letter-spacing:.08em}
+    .stat-icon{width:34px;height:34px;border:1px solid #e3263677;color:var(--red);display:grid;place-items:center;font-size:1rem;flex:none}
+    .hero-scroll{position:absolute;right:32px;bottom:48px;writing-mode:vertical-rl;color:#aaa;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase}
+    .hero-scroll:after{content:"";height:48px;width:1px;background:var(--red);display:inline-block;margin-top:14px}
+    section{padding:115px 0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+    .about-visual{position:relative;min-height:530px}
+    .about-main{position:absolute;left:0;top:0;width:76%;height:430px;object-fit:cover;filter:saturate(.65)}
+    .about-small{position:absolute;right:0;bottom:0;width:48%;height:260px;object-fit:cover;border:8px solid var(--black);filter:saturate(.65)}
+    .about-tag{position:absolute;left:0;bottom:20px;background:var(--red);padding:18px 22px;font:800 1.5rem var(--display);text-transform:uppercase;letter-spacing:.04em}
+    .about-content .section-copy{margin:24px 0 30px}
+    .about-line{height:1px;background:var(--line);margin:28px 0}
+    .about-note{display:flex;gap:14px;align-items:center;color:#ddd;font-size:.83rem;font-weight:700}
+    .about-note b{color:var(--red);font:800 2.3rem var(--display)}
+    .modalities{background:#0c0c0c}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}
+    .section-head .section-copy{max-width:360px}
+    .modality-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .modality-card{height:410px;position:relative;overflow:hidden;background:#171717;border:1px solid #ffffff18}
+    .modality-card img{width:100%;height:100%;object-fit:cover;filter:brightness(.58) saturate(.55);transition:.55s}
+    .modality-card:before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.96),transparent 70%);transition:.3s}
+    .modality-card:after{content:"";position:absolute;z-index:2;inset:0;border:1px solid transparent;box-shadow:inset 0 0 0 0 var(--red);transition:.3s;pointer-events:none}
+    .modality-card:hover img{transform:scale(1.08);filter:brightness(.78) saturate(.8)}
+    .modality-card:hover:after{border:2px solid var(--red);box-shadow:inset 0 -90px 90px -80px #e32636aa}
+    .modality-info{position:absolute;z-index:3;left:23px;right:20px;bottom:25px}
+    .modality-number{font:700 .85rem var(--display);color:var(--red);letter-spacing:.12em}
+    .modality-info h3{font:800 2.1rem/.95 var(--display);text-transform:uppercase;margin:9px 0}
+    .modality-info p{color:#c5c5c5;font-size:.78rem;line-height:1.6;max-height:0;opacity:0;transition:.3s}
+    .modality-card:hover .modality-info p{max-height:100px;opacity:1}
+    .gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:230px 230px;gap:13px;margin-top:44px}
+    .gallery-item{position:relative;overflow:hidden;background:#151515}
+    .gallery-item:first-child{grid-row:span 2}
+    .gallery-item img{width:100%;height:100%;object-fit:cover;filter:brightness(.78) saturate(.6);transition:.5s}
+    .gallery-item:hover img{transform:scale(1.05);filter:brightness(.95) saturate(.8)}
+    .gallery-item span{position:absolute;left:17px;bottom:16px;font:700 1.15rem var(--display);text-transform:uppercase;text-shadow:0 2px 8px #000}
+    .plans{background:#0c0c0c}
+    .plans-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:45px;align-items:stretch}
+    .plan-card{background:#151515;border:1px solid #ffffff18;padding:35px 30px;position:relative;min-height:310px;display:flex;flex-direction:column}
+    .plan-card.featured{border:1px solid var(--red);box-shadow:0 0 45px #e3263615;transform:translateY(-10px)}
+    .plan-label{position:absolute;top:0;right:0;background:var(--red);padding:8px 13px;font-size:.6rem;font-weight:900;letter-spacing:.12em}
+    .plan-card .plan-index{font:700 1rem var(--display);color:var(--red);letter-spacing:.15em}
+    .plan-card h3{font:800 2.6rem var(--display);margin:17px 0 10px}
+    .plan-card p{color:#aaa;line-height:1.7;font-size:.85rem;margin-bottom:28px}
+    .plan-card .btn{margin-top:auto;width:100%}
+    .testimonials{background:#050505}
+    .testimonial-empty{margin-top:38px;padding:45px;border:1px dashed #ffffff30;background:linear-gradient(135deg,#151515,#0b0b0b);display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .testimonial-empty strong{font:800 2rem var(--display);text-transform:uppercase}
+    .testimonial-empty p{color:#aaa;font-size:.88rem;line-height:1.7;max-width:470px;margin-top:8px}
+    .quote-mark{font:900 6rem/.7 var(--display);color:var(--red);opacity:.8}
+    .cta-section{padding:0;position:relative;overflow:hidden;background:var(--red)}
+    .cta-inner{min-height:390px;display:flex;align-items:center;justify-content:space-between;gap:35px;position:relative;isolation:isolate;padding-top:60px;padding-bottom:60px}
+    .cta-inner:before{content:"";position:absolute;z-index:-2;inset:0 0 0 37%;background:linear-gradient(90deg,var(--red),transparent 60%),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1300&q=85') center/cover;opacity:.55}
+    .cta-inner:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,var(--red) 0%,rgba(227,38,54,.9) 40%,rgba(5,5,5,.12) 100%)}
+    .cta-copy{max-width:650px}
+    .cta-copy .eyebrow{color:white}
+    .cta-copy .eyebrow:before{background:white}
+    .cta-copy h2{font:900 clamp(3.6rem,7vw,6.6rem)/.82 var(--display);text-transform:uppercase;margin:20px 0}
+    .cta-copy p{max-width:500px;color:#fff;line-height:1.7;margin-bottom:25px}
+    .cta-section .btn{background:#050505;border-color:#050505}
+    .cta-section .btn:hover{background:white;color:#050505;border-color:white}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;margin-top:42px}
+    .contact-list{display:grid;gap:23px;margin:30px 0}
+    .contact-item{display:flex;gap:15px;align-items:flex-start}
+    .contact-icon{width:42px;height:42px;display:grid;place-items:center;background:#e3263617;border:1px solid #e3263655;color:var(--red);flex:none}
+    .contact-item small{display:block;color:#888;font-size:.65rem;font-weight:800;letter-spacing:.13em;margin-bottom:6px}
+    .contact-item strong{font-size:.9rem;line-height:1.6}
+    .contact-actions{display:flex;gap:10px;flex-wrap:wrap}
+    .contact-actions .btn{font-size:.66rem;padding:13px 15px}
+    .map-frame{width:100%;height:410px;border:1px solid #ffffff20;filter:grayscale(1) invert(.9) contrast(.85)}
+    footer{background:#0c0c0c;border-top:1px solid var(--line);padding:55px 0 25px}
+    .footer-main{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:50px;padding-bottom:42px}
+    .footer-brand p{color:#999;font-size:.85rem;margin-top:18px}
+    .footer-col h4{font:700 1.2rem var(--display);text-transform:uppercase;margin-bottom:17px}
+    .footer-col a,.footer-col p{display:block;color:#999;font-size:.8rem;margin:11px 0;transition:.2s}
+    .footer-col a:hover{color:var(--red)}
+    .footer-bottom{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:20px;color:#777;font-size:.7rem}
+    .floating-wa{position:fixed;z-index:900;right:24px;bottom:24px;width:58px;height:58px;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 8px 30px #e3263666;transition:.25s}
+    .floating-wa:hover{transform:translateY(-5px) scale(1.05);background:#ff3345}
+    .floating-wa svg{width:27px;height:27px;fill:white}
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:1050px){.nav-links{gap:13px}.nav-links a{font-size:.6rem}.header-cta{font-size:.6rem;padding:12px}.modality-grid{grid-template-columns:repeat(2,1fr)}.modality-card{height:390px}}
+    @media(max-width:760px){
+      .container{width:min(100% - 36px,560px)}.site-header{height:74px}.brand{font-size:1.6rem}.header-cta{display:none}.menu-toggle{display:block}
+      .nav-links{position:fixed;inset:74px 0 auto;background:rgba(5,5,5,.98);padding:25px 25px 32px;display:flex;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line);transform:translateY(-130%);opacity:0;visibility:hidden;transition:.3s}
+      .nav-links.open{transform:translateY(0);opacity:1;visibility:visible}.nav-links a{font-size:.82rem;padding:16px 0;border-bottom:1px solid #ffffff12}
+      .hero{min-height:790px;height:100svh;max-height:900px;align-items:center}.hero-photo{inset:0;background-position:58% center;opacity:.72}.hero:before{background:linear-gradient(90deg,rgba(5,5,5,.94),rgba(5,5,5,.63)),linear-gradient(0deg,#050505 0%,transparent 55%)}
+      .hero-content{padding-top:65px}.hero-kicker{font-size:.62rem}h1{font-size:clamp(4rem,16vw,6rem)}.hero-description{font-size:.9rem;margin:25px 0}.hero-actions{display:grid;grid-template-columns:1fr}.hero-actions .btn{width:100%}
+      .hero-stats{grid-template-columns:repeat(2,1fr);gap:18px;margin-top:43px}.hero-stat{font-size:.59rem}.hero-scroll{display:none}
+      section{padding:82px 0}.about-grid{grid-template-columns:1fr;gap:35px}.about-visual{min-height:430px}.about-main{height:350px}.about-small{height:205px}.about-tag{bottom:4px}
+      .section-head{display:block}.section-head .section-copy{margin-top:18px}.section-title{font-size:clamp(3rem,13vw,4.4rem)}
+      .modality-grid{grid-template-columns:1fr 1fr;gap:9px}.modality-card{height:320px}.modality-info{left:14px;right:12px;bottom:17px}.modality-info h3{font-size:1.65rem}.modality-info p{font-size:.7rem;max-height:none;opacity:1}
+      .gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 160px 160px;gap:9px}.gallery-item:first-child{grid-row:span 2}.gallery-item span{font-size:1rem;left:11px;bottom:11px}
+      .plans-grid{grid-template-columns:1fr;gap:13px}.plan-card{min-height:275px}.plan-card.featured{transform:none}
+      .testimonial-empty{padding:28px;display:block}.quote-mark{font-size:4rem;margin-top:25px}
+      .cta-inner{min-height:440px;align-items:flex-start;justify-content:center;flex-direction:column}.cta-inner:before{inset:0;background-position:60% center}.cta-inner:after{background:linear-gradient(90deg,rgba(227,38,54,.97),rgba(227,38,54,.68))}
+      .cta-copy h2{font-size:clamp(3.8rem,15vw,5.4rem)}
+      .contact-grid{grid-template-columns:1fr;gap:32px}.map-frame{height:330px}
+      .footer-main{grid-template-columns:1fr 1fr;gap:35px}.footer-brand{grid-column:1/-1}.footer-bottom{flex-direction:column}
+    }
+    @media(max-width:390px){.modality-grid{grid-template-columns:1fr}.modality-card{height:350px}.hero-stats{gap:13px}.hero-stat{font-size:.55rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="site-header" id="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Fisiocorpus - início"><span class="brand-mark"></span><span>FISIOCORPUS<small>MOVIMENTO • SAÚDE • EVOLUÇÃO</small></span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+        <a href="#inicio">INÍCIO</a><a href="#academia">A ACADEMIA</a><a href="#modalidades">MODALIDADES</a><a href="#estrutura">ESTRUTURA</a><a href="#planos">PLANOS</a><a href="#contato">CONTATO</a>
+      </nav>
+      <a class="btn header-cta" href="https://wa.me/5566996833850?text=Ol%C3%A1%21%20Quero%20conhecer%20a%20Fisiocorpus." target="_blank" rel="noopener">QUERO ME MATRICULAR <span class="arrow">↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-photo" role="img" aria-label="Atleta treinando em uma academia com iluminação dramática"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-kicker">ACADEMIA FISIOCORPUS • SORRISO - MT</div>
+          <h1>PEQUENAS<br>MUDANÇAS.<span>GRANDES<br>TRANSFORMAÇÕES.</span></h1>
+          <p class="hero-description">Seu próximo nível começa aqui. Treine com determinação, evolua todos os dias e conquiste a melhor versão de você.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://wa.me/5566996833850?text=Ol%C3%A1%21%20Quero%20come%C3%A7ar%20a%20treinar%20na%20Fisiocorpus.">QUERO COMEÇAR AGORA <span class="arrow">↗</span></a>
+            <a class="btn btn-outline" href="#academia">CONHEÇA A FISIOCORPUS <span class="arrow">↓</span></a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><span class="stat-icon">↗</span>MUSCULAÇÃO</div>
+            <div class="hero-stat"><span class="stat-icon">⌁</span>TREINAMENTO FUNCIONAL</div>
+            <div class="hero-stat"><span class="stat-icon">◎</span>ACOMPANHAMENTO</div>
+            <div class="hero-stat"><span class="stat-icon">✦</span>EVOLUÇÃO CONSTANTE</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll">ROLE PARA DESCOBRIR</div>
+    </section>
+
+    <section id="academia">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <img class="about-main" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1100&q=85" alt="Ambiente de academia com equipamentos de treino" loading="lazy">
+          <img class="about-small" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=85" alt="Pessoa realizando exercício em academia" loading="lazy">
+          <div class="about-tag">SEU PRÓXIMO NÍVEL.</div>
+        </div>
+        <div class="about-content reveal">
+          <div class="eyebrow">CONHEÇA NOSSA ACADEMIA</div>
+          <h2 class="section-title">MUITO MAIS<br>QUE UM <span>TREINO.</span></h2>
+          <p class="section-copy">A Fisiocorpus é um espaço dedicado à saúde, ao movimento e à evolução. Aqui você encontra modalidades de treinamento para diferentes objetivos, em um ambiente preparado para transformar sua rotina.</p>
+          <div class="about-line"></div>
+          <div class="about-note"><b>01</b><span>UM PASSO DE CADA VEZ. UMA EVOLUÇÃO TODOS OS DIAS.</span></div>
+          <div style="margin-top:30px"><a class="btn btn-outline" href="#modalidades">EXPLORE AS MODALIDADES <span class="arrow">↘</span></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="modalities" id="modalidades">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="eyebrow">TREINE DO SEU JEITO</div><h2 class="section-title">ENCONTRE SEU <span>RITMO.</span></h2></div>
+          <p class="section-copy">Escolha como deseja evoluir. Descubra as modalidades e encontre o treino que combina com seus objetivos.</p>
+        </div>
+        <div class="modality-grid">
+          <article class="modality-card reveal"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=85" alt="Treino de musculação" loading="lazy"><div class="modality-info"><span class="modality-number">01 / FORÇA</span><h3>MUSCULAÇÃO</h3><p>Treinamento de força para desenvolver seu condicionamento e alcançar seus objetivos físicos.</p></div></article>
+          <article class="modality-card reveal"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=85" alt="Treinamento funcional" loading="lazy"><div class="modality-info"><span class="modality-number">02 / MOVIMENTO</span><h3>FUNCIONAL</h3><p>Exercícios dinâmicos para desenvolver força, resistência, mobilidade e condicionamento.</p></div></article>
+          <article class="modality-card reveal"><img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=800&q=85" alt="Treinamento de alta intensidade" loading="lazy"><div class="modality-info"><span class="modality-number">04 / DESAFIO</span><h3>CROSS TRAINING</h3><p>Treinamento dinâmico que combina diferentes exercícios para desafiar seus limites.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="estrutura">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="eyebrow">UM AMBIENTE PARA EVOLUIR</div><h2 class="section-title">ESTRUTURA PARA<br>SUA <span>EVOLUÇÃO.</span></h2></div>
+          <p class="section-copy">Um espaço dedicado ao movimento e ao treino. Conheça um pouco do universo fitness que inspira sua próxima conquista.</p>
+        </div>
+        <div class="gallery">
+          <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1100&q=85" alt="Visão ampla de uma academia" loading="lazy"><span>AMBIENTE DE TREINO</span></div>
+          <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=800&q=85" alt="Área de treinamento com pesos" loading="lazy"><span>FORÇA E FOCO</span></div>
+          <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=85" alt="Treinamento de musculação" loading="lazy"><span>MUSCULAÇÃO</span></div>
+          <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=85" alt="Pessoa treinando" loading="lazy"><span>DEDICAÇÃO</span></div>
+          <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=85" alt="Atleta durante exercício" loading="lazy"><span>EVOLUÇÃO CONSTANTE</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="plans" id="planos">
+      <div class="container">
+        <div class="eyebrow">ESCOLHA SEU OBJETIVO</div>
+        <h2 class="section-title">SEU INVESTIMENTO<br>EM <span>VOCÊ.</span></h2>
+        <p class="section-copy">Cada jornada começa com uma decisão. Consulte nossa equipe para conhecer os planos, valores e condições disponíveis.</p>
+        <div class="plans-grid">
+          <article class="plan-card reveal"><span class="plan-index">01 / COMEÇO</span><h3>PLANO BÁSICO</h3><p>Quer dar o primeiro passo? Converse com nossa equipe e descubra as opções disponíveis.</p><a class="btn btn-outline" href="https://wa.me/5566996833850?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20os%20planos%20e%20valores%20da%20Fisiocorpus.">CONSULTAR PLANOS <span class="arrow">↗</span></a></article>
+          <article class="plan-card featured reveal"><span class="plan-label">OPÇÃO EM DESTAQUE</span><span class="plan-index">02 / EVOLUÇÃO</span><h3>PLANO COMPLETO</h3><p>Conheça as possibilidades para manter sua rotina de treinos e avançar nos seus objetivos.</p><a class="btn" href="https://wa.me/5566996833850?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20os%20planos%20e%20valores%20da%20Fisiocorpus.">CONSULTAR PLANOS <span class="arrow">↗</span></a></article>
+          <article class="plan-card reveal"><span class="plan-index">03 / PERFORMANCE</span><h3>PLANO PREMIUM</h3><p>Fale com a equipe e veja qual opção atende melhor ao que você procura.</p><a class="btn btn-outline" href="https://wa.me/5566996833850?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20os%20planos%20e%20valores%20da%20Fisiocorpus.">CONSULTAR PLANOS <span class="arrow">↗</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="depoimentos">
+      <div class="container">
+        <div class="eyebrow">HISTÓRIAS DE EVOLUÇÃO</div>
+        <h2 class="section-title">QUEM TREINA,<br>SENTE A <span>DIFERENÇA.</span></h2>
+        <div class="testimonial-empty reveal">
+          <div><strong>SUA HISTÓRIA<br>PODE ESTAR AQUI.</strong><p>Este espaço está preparado para receber experiências e avaliações reais de alunos da Fisiocorpus. Em breve, histórias de quem vive a evolução por aqui.</p></div>
+          <div class="quote-mark">“</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container cta-inner">
+        <div class="cta-copy reveal">
+          <div class="eyebrow">O SEU MOMENTO É AGORA</div>
+          <h2>CHEGOU A HORA<br>DE MUDAR.</h2>
+          <p>Não espere pelo momento perfeito. Comece hoje a construir a sua melhor versão.</p>
+          <a class="btn" href="https://wa.me/5566996833850?text=Ol%C3%A1%21%20Quero%20saber%20como%20come%C3%A7ar%20na%20Fisiocorpus.">FALE COM A FISIOCORPUS <span class="arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="container">
+        <div class="eyebrow">ESTAMOS ESPERANDO POR VOCÊ</div>
+        <h2 class="section-title">VENHA TREINAR<br>COM A <span>GENTE.</span></h2>
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="contact-list">
+              <div class="contact-item"><span class="contact-icon">⌖</span><div><small>ENDEREÇO</small><strong>Av. Curitiba, 3055 – Centro Norte,<br>Sorriso – MT.</strong></div></div>
+              <div class="contact-item"><span class="contact-icon">↗</span><div><small>WHATSAPP</small><strong>(66) 99683-3850</strong></div></div>
+              <div class="contact-item"><span class="contact-icon">◎</span><div><small>INSTAGRAM</small><strong>@academia.fisiocorpus</strong></div></div>
+            </div>
+            <div class="contact-actions">
+              <a class="btn" href="https://wa.me/5566996833850" target="_blank" rel="noopener">WHATSAPP ↗</a>
+              <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=Academia+Fisiocorpus+Av.+Curitiba+3055+Sorriso+MT" target="_blank" rel="noopener">COMO CHEGAR ↗</a>
+              <a class="btn btn-outline" href="https://www.instagram.com/academia.fisiocorpus/" target="_blank" rel="noopener">INSTAGRAM ↗</a>
+            </div>
+          </div>
+          <div class="reveal">
+            <iframe class="map-frame" title="Localização da Academia Fisiocorpus em Sorriso - MT" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Academia%20Fisiocorpus%20Av.%20Curitiba%203055%20Sorriso%20MT&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand"><a class="brand" href="#inicio"><span class="brand-mark"></span><span>FISIOCORPUS<small>MOVIMENTO • SAÚDE • EVOLUÇÃO</small></span></a><p>Movimento, saúde e evolução.</p></div>
+        <div class="footer-col"><h4>NAVEGAÇÃO</h4><a href="#inicio">Início</a><a href="#academia">A academia</a><a href="#modalidades">Modalidades</a><a href="#estrutura">Estrutura</a><a href="#planos">Planos</a><a href="#depoimentos">Depoimentos</a></div>
+        <div class="footer-col"><h4>FALE COM A GENTE</h4><a href="https://wa.me/5566996833850" target="_blank" rel="noopener">WhatsApp: (66) 99683-3850</a><a href="https://www.instagram.com/academia.fisiocorpus/" target="_blank" rel="noopener">Instagram: @academia.fisiocorpus</a><p>Av. Curitiba, 3055 – Centro Norte, Sorriso – MT.</p></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Fisiocorpus. Todos os direitos reservados.</span><span>FEITO PARA QUEM NÃO PARA DE EVOLUIR.</span></div>
+    </div>
+  </footer>
+
+  <a class="floating-wa" href="https://wa.me/5566996833850?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Fisiocorpus." target="_blank" rel="noopener" aria-label="Conversar com a Fisiocorpus pelo WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3C8.85 3 3.02 8.78 3.02 15.9c0 2.28.61 4.51 1.77 6.48L3 29l6.82-1.78a13.1 13.1 0 0 0 6.2 1.56h.01c7.17 0 13-5.78 13-12.9 0-3.45-1.35-6.69-3.8-9.13A12.9 12.9 0 0 0 16.02 3zm0 23.6h-.01c-1.9 0-3.77-.51-5.4-1.48l-.39-.23-4.05 1.06 1.08-3.93-.25-.4a10.67 10.67 0 0 1-1.64-5.72c0-5.88 4.82-10.66 10.67-10.66 2.84 0 5.52 1.1 7.53 3.12a10.57 10.57 0 0 1 3.12 7.54c0 5.88-4.81 10.66-10.66 10.66zm5.86-7.98c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.73.16-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.59-.96-.85-1.61-1.9-1.8-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.39-.26-.62-.53-.54-.73-.55h-.62c-.22 0-.57.08-.86.4-.3.32-1.13 1.1-1.13 2.68s1.16 3.11 1.32 3.33c.16.21 2.28 3.47 5.52 4.87.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.13-.29-.21-.62-.37z"/></svg>
+  </a>
+
+  <script>
+    const header = document.getElementById('header');
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 35);
+    }, { passive: true });
+
+    menuToggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      document.body.classList.toggle('menu-open', open);
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+      menuToggle.textContent = open ? '×' : '☰';
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        document.body.classList.remove('menu-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Abrir menu');
+        menuToggle.textContent = '☰';
+      });
+    });
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
